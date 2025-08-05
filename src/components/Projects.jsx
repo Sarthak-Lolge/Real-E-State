@@ -8,16 +8,7 @@ import Title from "./Title";
 function Projects() {
   return (
     <div className="mt-5">
-      {/* <div className="text-center ">
-        <p className="fs-1 ">
-          <b>Projects</b>
-          <span style={{ textDecoration: "underline" }}> Completed</span>
-        </p>
-        <p className="px-5">
-          Crafting Spaces, Building Legacies—Explore Our Portfolio
-        </p>
-      </div> */}
-
+  
       <Title text1={'Projects'} text2={'Completed'} text3={'Crafting Spaces, Building Legacies—Explore Our Portfolio'}/>
 
       <div className="container-md ">

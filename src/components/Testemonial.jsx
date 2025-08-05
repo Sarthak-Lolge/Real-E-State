@@ -2,16 +2,13 @@ import { assets, testimonialsData } from "../assets/assets";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import Card from "react-bootstrap/Card";
+import Title from "./Title";
 function Testemonial() {
   return (
     <div className="mt-5">
-      <div className="text-center ">
-        <p className="fs-1 ">
-          <b>Customer</b>
-          <span style={{ textDecoration: "underline" }}> Testimonials</span>
-        </p>
-        <p className="px-5">Real Stories from Those Who Found Home with Us</p>
-      </div>
+      
+
+      <Title text1={'Customer'} text2={'Testimonials'} text3={'Real Stories from Those Who Found Home with Us'}/>
 
       <div className="container-md">
         <Row>
