@@ -15,8 +15,8 @@ function Projects() {
         <Row>
           {projectsData.map((items) => {
             return (
-              <Col className="p-auto">
-                <Card style={{ width: "18rem" , marginTop:"20px", marginBottom:"20px"}} className="mx-auto">
+              <Col lg={4} md={6} sm={12} className="p-auto">
+                <Card style={{ width: "22rem" , marginTop:"20px", marginBottom:"20px"}} className="mx-auto">
                   <Card.Img variant="top" style={{height:"300px"}} src={items.image} />
                   <Card.Body>
                     <Card.Title>{items.title}</Card.Title>

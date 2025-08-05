@@ -6,7 +6,6 @@ import Title from "./Title";
 function Testemonial() {
   return (
     <div className="mt-5">
-      
 
       <Title text1={'Customer'} text2={'Testimonials'} text3={'Real Stories from Those Who Found Home with Us'}/>
 
@@ -15,9 +14,9 @@ function Testemonial() {
           {testimonialsData.map((items) => {
             return (
               <Col>
-              <Card style={{ width: "18rem",  marginTop:"20px", marginBottom:"20px"}} className="mx-auto text-center pt-2 shadow p-3 mb-5 bg-white rounded">
+              <Card style={{ width: "20rem",  marginTop:"20px", marginBottom:"20px"}} className="mx-auto text-center pt-2 shadow p-2 mb-5 bg-white rounded">
                 <div>
-                  <Card.Img variant="top" className="" style={{height:"100px", width:"100px"}} src={items.image} />
+                  <Card.Img variant="top" className="pt-2" style={{height:"100px", width:"100px"}} src={items.image} />
                   </div>
                 <Card.Body>
                   <Card.Title>{items.name}</Card.Title>

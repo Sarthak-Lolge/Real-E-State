@@ -6,7 +6,7 @@ import Button from "react-bootstrap/Button";
 import Title from "./Title";
 function About() {
   return (
-    <div id="about">
+    <div id="about" >
 
       <Title text1={'About'} text2={'Our Brand'} text3={'Passionate About Properties, Dedicated to Your Vision'}/>
 
