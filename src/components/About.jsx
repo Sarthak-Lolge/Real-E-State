@@ -3,15 +3,12 @@ import { assets } from "../assets/assets";
 import Row from "react-bootstrap/Row";
 import Col from "react-bootstrap/Col";
 import Button from "react-bootstrap/Button";
+import Title from "./Title";
 function About() {
   return (
     <div id="about">
-      <div className="text-center">
-        <p className="fs-1" >
-          <b>About</b> <span style={{textDecoration:"underline"}}>Our Brand</span>
-        </p>
-        <p className="px-5">Passionate About Properties, Dedicated to Your Vision</p>
-      </div>
+
+      <Title text1={'About'} text2={'Our Brand'} text3={'Passionate About Properties, Dedicated to Your Vision'}/>
 
       <div className="container-md  ">
         <Row className="px-auto">
